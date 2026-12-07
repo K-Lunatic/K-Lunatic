@@ -2,7 +2,9 @@
 
 컴퓨터공학을 공부하면서 웹 서비스와 게임, 행사 현장에서 쓸 도구를 만들어 왔습니다. 웹은 주로 Node.js·TypeScript로 서버와 데이터 저장소를 다룹니다. 요즘은 Godot 멀티플레이와 ESP32 같은 임베디드 기기를 더 깊게 공부하고 있습니다. AI는 강의자료로 복습 문제를 만들거나 생활 기록을 조회하는 도구에 써봤습니다.
 
-[LinkedIn](https://www.linkedin.com/in/%EB%8B%A4%ED%95%9C-%EA%B9%80-09312b425/) · [전체 프로젝트](https://github.com/K-Lunatic/Foundation/blob/Default/PROJECTS.md) · [CS 학습 기록](https://github.com/K-Lunatic/Bedrock)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-k--dahan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/k-dahan/)
+
+[전체 프로젝트](https://github.com/K-Lunatic/Foundation/blob/Default/PROJECTS.md) · [CS 학습 기록](https://github.com/K-Lunatic/Bedrock)
 
 ## 웹 서비스와 데이터
 
