@@ -24,4 +24,4 @@
 
 - **[터틀넥](https://github.com/K-Lunatic/Turtleneck)** — 해커톤에서 시작했습니다. 학교 과제와 강의자료를 확인하고, 자료를 바탕으로 만든 문제를 웹 시험지에서 풉니다.
 
-성향 테스트 **[Our-Frequency](https://our-frequency.vercel.app/)**도 만들었습니다. [프로젝트별 구현과 데모 보기](https://github.com/K-Lunatic/Foundation/blob/Default/PROJECTS.md)
+성향 테스트 [**Our-Frequency**](https://our-frequency.vercel.app/)도 만들었습니다. [프로젝트별 구현과 데모 보기](https://github.com/K-Lunatic/Foundation/blob/Default/PROJECTS.md)
