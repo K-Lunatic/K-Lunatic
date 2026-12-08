@@ -17,6 +17,10 @@
 - **[BID! LIMIT](https://github.com/K-Lunatic/bid-limit)** — [Roomcon](https://roomcon.team/) 첫 회차에 참여하면서 혼자 개발한 4인 경매 카드 게임입니다. Godot에서 WebRTC로 멀티플레이와 브라우저 음성 채팅을 구현했습니다. [플레이](https://bid-limit.vercel.app/)
 - **[Catpera Symphony](https://github.com/K-Lunatic/catpera-public)** — 직접 만든 고양이 3D 모델을 MIDI에 맞춰 움직이게 만든 웹 오케스트라입니다. [체험](https://k-lunatic.github.io/catpera-public/)
 
+## 웹·인터랙티브 프로젝트
+
+- **[Our-Frequency](https://our-frequency.vercel.app/)** — 질문과 답변을 바탕으로 성향을 탐색하는 인터랙티브 웹 서비스입니다. React 기반 UI와 결과 시각화 흐름을 구현했습니다.
+
 ## 임베디드와 현장 도구
 
 - **[Punch Master](https://github.com/K-Lunatic/punch-master)** — M5Atom(ESP32)의 IMU 입력을 Unity 펀치 게임에 연결했습니다.
@@ -26,4 +30,4 @@
 
 - **[터틀넥](https://github.com/K-Lunatic/Turtleneck)** — 해커톤에서 시작했습니다. 학교 과제와 강의자료를 확인하고, 자료를 바탕으로 만든 문제를 웹 시험지에서 풉니다.
 
-성향 테스트 [**Our-Frequency**](https://our-frequency.vercel.app/)도 만들었습니다. [프로젝트별 구현과 데모 보기](https://github.com/K-Lunatic/Foundation/blob/Default/PROJECTS.md)
+[프로젝트별 구현과 데모 보기](https://github.com/K-Lunatic/Foundation/blob/Default/PROJECTS.md)
